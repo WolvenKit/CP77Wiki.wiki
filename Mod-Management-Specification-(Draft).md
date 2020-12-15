@@ -1,6 +1,4 @@
-# Mod Management Specification (Draft)
-
-## Package format
+# Package format
 All mod deliverables are to be shipped in a standard package format. The packages are zip files that contain all of the mod's content as well as a small amount of metadata to instruct how the package should be installed.
 
 Currently the following fields for a metadata file in the package are planned:
@@ -22,7 +20,13 @@ Additionally, the following metadata could be included in some shape or form:
 * Package icon
 * Long description / readme
 
+# Tooling
+
 ## Responsibilities of a mod manager
 * Download and cache mods from the internet (where?) to the local filesystem
 * Extract installed packages to a managed location
 * Symlink active mods to the game directory in a way they get appropriately loaded by the game
+
+# Install Strategies
+
+* List planned and supported install strategies here
