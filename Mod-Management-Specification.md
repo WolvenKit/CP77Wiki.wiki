@@ -1,0 +1,1 @@
+Add plan for how mod managers should function here
