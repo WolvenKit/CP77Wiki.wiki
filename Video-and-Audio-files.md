@@ -1,4 +1,5 @@
 # Archives
+_**Not all archives are well documented at this time.**_
 * basegame_5_video
 * audio_1_general
 * audio_2_soundbanks
@@ -17,14 +18,16 @@ They exist as Bink/Bink 2 files that can be played via [RadTools](http://www.rad
 
 Use [ww2ogg](https://github.com/hcs64/ww2ogg) to convert decompressed archive audio to .ogg format, [Revorb](https://cloudflare-ipfs.com/ipfs/QmVgjfU7qgPEtANatrfh7VQJby9t1ojrTbN7X8Ei4djF4e/revorb.exe) to get smaller and cleaner files that can be palyed through VLC, as well as [ffmpeg](https://ffmpeg.org/download.html) for convenient playback. This conversion will be executed via command line.
 
-To execute a conversion:   
+To execute a conversion:  
 `.\ww2ogg.exe "<!AudioFilePath!>.wem" --pcb packed_codebooks_aoTuV_603.bin`  
-_The argument on the end is important so as not to return gibberish audio files._
+_The argument on the end is important so as not to return gibberish audio files._ 
+
 It is also recommended to turn down volume on playback.
 
 Playback can be executed through ffmpeg.  
-`ffplay.exe <!AudioFilePath!>.ogg`  
+`ffplay.exe <!AudioFilePath!>.ogg`   
 Or VLC if run through Revorb.  
+
 
 ***
 Pulled from [Issue 3](https://github.com/WolvenKit/CP77Wiki/issues/3)
