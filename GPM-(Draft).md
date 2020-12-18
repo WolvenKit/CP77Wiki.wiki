@@ -31,7 +31,7 @@ Game Package Manager is a CLI tool that will enable:
 | `cache remove`     |                      | Delete's a package from the local package cache.                                |      
            
 ### Metadata
-* JSON Format.
+* TOML --> JSON.
 * License will have a SPDX Expression 
 * Basic metadata should be made through CLI when triggered by `build` or `publish`.
 * Contains title and small description up to 250 Characters.
@@ -45,7 +45,7 @@ Game Package Manager is a CLI tool that will enable:
 * Identifiers or priority for stores to address duplicate mods across repositories.
 
 ### Installation Strategies
-**Todo**
+* VFS 3 Categories.
 
 ### Nightly Releases
 **Todo**
