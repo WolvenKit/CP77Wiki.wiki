@@ -4,7 +4,7 @@
 Game Package Manager is a CLI tool that will enable:
 
 * Download of mod packages from stores.
-* Installation of mod packages from stores or locally to the game.
+* Installation of mod packages from stores or locally to a game.
 * Uninstall mod packages.
 * Package mods.
 * Upload package mods for stores.
@@ -45,6 +45,7 @@ Game Package Manager is a CLI tool that will enable:
 * Identifiers or priority for stores to address duplicate mods across repositories.
 
 ### Installation Strategies
+**Nothing confirmed**
 
 ## GUI
 
