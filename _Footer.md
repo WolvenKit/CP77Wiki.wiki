@@ -1,0 +1,1 @@
+Pulled from [Issue 3](https://github.com/WolvenKit/CP77Wiki/issues/3)
