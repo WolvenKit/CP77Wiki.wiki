@@ -45,7 +45,10 @@ Game Package Manager is a CLI tool that will enable:
 * Identifiers or priority for stores to address duplicate mods across repositories.
 
 ### Installation Strategies
-**Nothing confirmed**
+**Todo**
+
+### Nightly Releases
+**Todo**
 
 ## GUI
 
