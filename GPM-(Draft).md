@@ -22,7 +22,7 @@ Game Package Manager is a CLI tool that will enable:
 | `enable`           |                      | Enables a locally installed dependency.                                         |
 | `disable`          |                      | Disables a currently enabled dependency locally.                                |
 | `remote list`      |                      | Lists stores that are already installed.                                        |
-| `remote add`       |                      | Adds a store to `store list` via specifying URL.                                |
+| `remote add`       |                      | Adds a store to `remote list` via specifying URL.                               |
 | `remote remove`    |                      | Removes a previously installed store specified by URL.                          |
 | `search`           |                      | Searches packages from added remotes.                                           |
 | `cache list`       |                      | Lists packages in the local package cache.                                      |
