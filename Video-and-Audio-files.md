@@ -24,4 +24,7 @@ It is also recommended to turn down volume on playback.
 
 Playback can be executed through ffmpeg.  
 `ffplay.exe <!AudioFilePath!>.ogg`  
-Or VLC if run through Revorb.
+Or VLC if run through Revorb.  
+
+***
+Pulled from [Issue 3](https://github.com/WolvenKit/CP77Wiki/issues/3)
