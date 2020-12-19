@@ -10,6 +10,17 @@ Game Package Manager is a CLI tool that will enable:
 * Upload package mods for stores.
 * Required dependencies will be handled by GPM
 
+## Keywords used in this document
+> __*__ means the definition is either incomplete or needs verification and anyone with more knowledge is free to edit the definition.
+
+- `Project`: a project is the foundation of GPM, it is a directory on the user's disk where dependencies can be added to form a modpack.
+The project can be composed only of dependencies, source code for a new mod or both.
+- `Package`: a package is what a project becomes once it is stored in the store. A package is an archive with its own folder architecture and metadata files
+- `Dependency`: a dependency is essentially a `package` that a `project` depends on.
+- `Remote` or a `Store`: is a server on the internet storing the `Packages` and exposes them to the users in an organised way.
+- `Local package cache`*: 
+
+
 ## CLI
 | Command            | Usage                | Description                                                                     |
 |--------------------|----------------------|---------------------------------------------------------------------------------|
