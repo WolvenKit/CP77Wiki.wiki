@@ -5,9 +5,9 @@
 ## What is in this document
 In this document you will find more information on what GPM or Games Package Manager is, what is its purpose and how could you use it effectively.
 
-- First comes the section about the unique keywords use to describe GPM and its environment.
-- Then is explained what is GPM and what is its purpose
-- And finally what GPM offers through its set of commands
+- [[1]](#keywords-used-in-this-document) First comes the section about the unique keywords use to describe GPM and its environment.
+- [[2]](#what-is-game-package-manager) Then is explained what is GPM and what is its purpose
+- [[3]](#CLI) And finally what GPM offers through its set of commands
 
 ## Keywords used in this document
 > __*__ means the definition is either incomplete or needs verification and anyone with more knowledge is free to edit the definition.
