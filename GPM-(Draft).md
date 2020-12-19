@@ -1,14 +1,13 @@
 # GPM
 
 **NOTHING HERE IS FINAL**  
-Game Package Manager is a CLI tool that will enable:
 
-* Download of mod packages from stores.
-* Installation of mod packages from stores or locally to a game.
-* Uninstall mod packages.
-* Package mods.
-* Upload package mods for stores.
-* Required dependencies will be handled by GPM
+## What is in this document
+In this document you will find more information on what GPM or Games Package Manager is, what is its purpose and how could you use it effectively.
+
+- First comes the section about the unique keywords use to describe GPM and its environment.
+- Then is explained what is GPM and what is its purpose
+- And finally what GPM offers through its set of commands
 
 ## Keywords used in this document
 > __*__ means the definition is either incomplete or needs verification and anyone with more knowledge is free to edit the definition.
@@ -19,6 +18,18 @@ The project can be composed only of dependencies, source code for a new mod or b
 - `Dependency`: a dependency is essentially a `package` that a `project` depends on.
 - `Remote` or a `Store`: is a server on the internet storing the `Packages` and exposes them to the users in an organised way.
 - `Local package cache`*: 
+
+## What is **G**ame **P**ackage **M**anager
+Game Package Manager is a CLI tool that will enable:
+
+* Download of mod packages from stores.
+* Installation of mod packages from stores or locally to a game.
+* Uninstall mod packages.
+* Package mods.
+* Upload package mods for stores.
+* Required dependencies will be handled by GPM
+
+
 
 
 ## CLI
