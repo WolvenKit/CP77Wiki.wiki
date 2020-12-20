@@ -26,7 +26,10 @@ It is also recommended to turn down volume on playback.
 
 Playback can be executed through ffmpeg.  
 `ffplay.exe <!AudioFilePath!>.ogg`   
-Or VLC if run through Revorb.  
+
+VLC can be used if run through Revorb.  
+
+[Foobar2000](http://www.foobar2000.org) can also be used along with [vgmstream plugin](https://www.foobar2000.org/components/view/foo_input_vgmstream) installed through foobar2000 preferences page.
 
 
 ***
